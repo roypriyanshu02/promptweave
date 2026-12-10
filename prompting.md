@@ -2,7 +2,7 @@
 
 Actionable rules for writing prompts, API payloads, and repo instruction files for 2026 reasoning models and coding harnesses.
 
-Last verified: 2026-11-28
+Last verified: 2026-12-10
 
 ## Universal Rules (All 2026 Reasoning Models)
 - **Drop `"think step by step"` / `"show your reasoning"`:** Native reasoning models (`GPT-6`, `Claude 5.5`, `Gemini 4`, `Grok 4.7`, `DeepSeek V4`, `Qwen 3+`) reason internally; CoT prose bloats tokens, adds latency, or triggers fallback loops.
@@ -25,7 +25,7 @@ Last verified: 2026-11-28
 - **Convey complexity clearly:** Adaptive thinking scales depth from prompt difficulty; vague prompts cause shallow reasoning.
 - **Less is more:** Strip rigid `always`/`never` micro-rules; provide rich context, goal, boundaries, and verification criteria (e.g., *"write failing tests for edge cases, then make them pass"*).
 
-### Google (`Gemini 4 Carbon`, `Neon`, `Hydrogen`, `Argon`)
+### Google (`Gemini 4 Carbon`, `Neon`, `Hydrogen`)
 - **Thinking budget (`google-genai`):** Tune `thinking_level` (`MINIMAL`, `LOW`, `MEDIUM`, `HIGH`, `XHIGH`; labeled `Extra` / `Extra High` in Antigravity UI):
   ```python
   config=types.GenerateContentConfig(
@@ -73,11 +73,11 @@ Last verified: 2026-11-28
 - **Directory scoping:** Codex walks `$CODEX_HOME` → repo root → `cwd`, concatenating one file per directory (`AGENTS.override.md` overrides `AGENTS.md` in the same folder; combined cap is 32 KiB via `project_doc_max_bytes`; restart CLI to reload edits).
 - **Suppress preambles/status updates:** Instruct Codex not to emit upfront plans or mid-run status chatter (high-effort models can stop early if distracted). Use **Plan Mode** before edits on large tasks.
 
-### Cursor, Windsurf & GitHub Copilot
+### Grok Build (Cursor), Devin Desktop (Windsurf) & GitHub Copilot
 - **File paths:**
-  - Cursor: `.cursor/rules/*.mdc` (glob-scoped) or `.cursorrules`.
-  - Windsurf: `.windsurf/rules/*.md` or `.windsurfrules` (also supports `AGENTS.md`).
+  - Grok Build (Cursor): `.cursor/rules/*.mdc` (glob-scoped) or `.cursorrules`.
+  - Devin Desktop (Windsurf): `.windsurf/rules/*.md` or `.windsurfrules` (also supports `AGENTS.md`).
   - GitHub Copilot: `.github/copilot-instructions.md` + `.github/instructions/*.instructions.md` (with `applyTo:` glob frontmatter).
 - **Keep rules ≤150–200 lines per scope** to prevent instruction-following fatigue.
 - **4-part layout:** Stack Declaration (exact versions) → Architecture/Layout → Code Style/Patterns → `NEVER` Anti-patterns.
-- **Single source of truth:** Maintain one canonical rule set (e.g., `AGENTS.md` or `.github/instructions/`) and sync to other editors to avoid drift.
+- **Single source of truth:** Maintain one canonical rule set (e.g., `AGENTS.md` or `.github/instructions/`) and symlink or sync to other editors (`ln -s AGENTS.md CLAUDE.md`) to avoid drift.

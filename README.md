@@ -75,7 +75,7 @@ Run [refresh.md](refresh.md) manually or on a schedule:
 
 ## Conventions
 
-- **AA Index:** Artificial Analysis Intelligence Index (`v5.0.2`, `0–100`, verified `2026-11-28`). `—` marks unverified fields.
+- **AA Index:** Artificial Analysis Intelligence Index (`v5.0.2`, `0–100`, verified `2026-12-10`). `—` marks unverified fields.
 - **Cost:** USD per 1M tokens (`Input / Cached / Output`).
 - **Expansion rule:** Keep entries scannable (`key: value` and tables). Split a `<name>.md` file only when an entry exceeds ~50 lines.
 

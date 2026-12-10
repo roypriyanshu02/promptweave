@@ -1,6 +1,6 @@
 # Providers & Public Apps
 
-Last verified: 2026-11-28
+Last verified: 2026-12-10
 
 For model specs, API IDs, AA scores, and token costs, see [models.md](models.md).
 
@@ -23,6 +23,6 @@ For model specs, API IDs, AA scores, and token costs, see [models.md](models.md)
 - **Retired API slugs:** `Grok 3`, original `Grok 4` (auto-routed to `Grok 4.3`).
 
 ## Other Public Apps & APIs
-- **Perplexity AI:** Conversational answer engine + Sonar API (`sonar`, `sonar-pro`) for live web-grounded search with inline citations.
-- **Mistral (`Le Chat`):** Web assistant + API; EU compliance focus, Apache 2.0 open-weight releases.
-- **Cohere (`Coral` / API):** Enterprise RAG (`Command R`, `Command R+`), multi-step tool use, secure deployments.
+- **Perplexity AI:** Conversational answer engine + Sonar API (`Sonar Small`, `Large`, `Pro`, `Reasoning Pro`) for live web-grounded search with inline citations, plus Agent/Orchestrator API.
+- **Mistral (`Le Chat`):** Web assistant + La Plateforme API (`Mistral Large 4` preview, `Medium 3.5`, `Large 3`, `Small 4`); EU compliance focus, Apache 2.0 open-weight releases.
+- **Cohere (`Coral` / API):** Enterprise RAG (`Command A+`, `Command R`, `Command R7B`), `Embed 5` / `Rerank 5` / `Parse 5`, multi-step tool use, secure deployments.

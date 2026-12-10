@@ -2,7 +2,7 @@
 
 How to structure system prompts and pick the right model/harness for Personal, Engineering, Business, and Research tasks.
 
-Last verified: 2026-11-28
+Last verified: 2026-12-10
 
 ## 1. System Prompt Anatomy (2026 Baseline)
 - **Separate instructions from data:** Wrap dynamic inputs in XML tags (`<context>`, `<constraints>`, `<output_format>`) or clear Markdown sections.
@@ -44,7 +44,7 @@ For full specs, API IDs, and prices, see [models.md](models.md) and [harnesses.m
 | Use Case | Top Proprietary Pick | Top Open-Weight Pick | Best Harness / App |
 | :--- | :--- | :--- | :--- |
 | **Hard Architecture / Deep Reasoning** | `Claude Fable 5.2` (AA ~65), `GPT-6.2 Astra` (AA ~62), `Gemini 4 Carbon` (AA ~60) | `DeepSeek R2 / V4`, `Kimi K3.1 Pro` | **Antigravity** (Carbon planner) / **Claude Code** |
-| **Daily Production Coding** | `Gemini 4 Neon` (AA ~61–62), `Claude Sonnet 5.5`, `GPT-6.2 / 6.1 Sol`, `Grok 4.7` | `Qwen3 Coder / Qwen 3.8 / 4`, `GLM-5.3 / 5.4` | **Antigravity** (Neon/Hydrogen Orchestrator), **Claude Code**, **Codex CLI**, **Cursor** |
-| **High-Volume / Low-Cost Automation** | `GPT-6 Luna` ($0.10 / — / $0.50), `Claude Haiku 5.5` ($0.10 / — / $0.50), `Gemini 3.8 Flash` | `DeepSeek V4.1 Flash`, `Gemma 4` (local) | Direct API (`Responses` / `google-genai`) / `Ollama` |
+| **Daily Production Coding** | `Gemini 4 Neon` (AA ~61–62), `Claude Sonnet 5.5`, `GPT-6.2 / 6.1 Sol`, `Grok 4.7` | `Qwen3 Coder / Qwen 3.8 / Qwen4-35B-A3B`, `GLM-5.2` | **Antigravity** (Neon/Hydrogen Orchestrator), **Claude Code**, **Codex CLI**, **Grok Build (Cursor)** |
+| **High-Volume / Low-Cost Automation** | `GPT-6 Luna` ($0.10 / — / $0.50), `Claude Haiku 5.5` ($0.10 / $0.01 / $0.50), `Gemini 3.8 Flash` | `DeepSeek V4.1 Flash`, `Gemma 4` (local) | Direct API (`Responses` / `google-genai`) / `Ollama` |
 | **Live Web Research & Citations** | `Perplexity Sonar Pro`, `Gemini` (Search grounding) | `Kimi K3` (1M+ doc synthesis) | **Perplexity AI** / **Gemini** Deep Research |
-| **Enterprise RAG & Compliance** | `Cohere Command R+`, `Claude Opus 5.5` | `Mistral Large 3 / Small 4` (Small 4: Apache 2.0) | **Le Chat** / **Cohere** / self-hosted `vLLM` |
+| **Enterprise RAG & Compliance** | `Cohere Command A+`, `Claude Opus 5.5` | `Mistral Large 4 / Small 4` (Small 4: Apache 2.0) | **Le Chat** / **Cohere** / self-hosted `vLLM` |

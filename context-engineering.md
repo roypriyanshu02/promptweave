@@ -2,7 +2,7 @@
 
 Production architecture patterns for multi-turn agents: context windows, prompt caching, loops, sub-agents, MCP, and `SKILL.md`.
 
-Last verified: 2026-11-28
+Last verified: 2026-12-10
 
 ## 1. Context Engineering (The 4 Pillars)
 Dumping everything into a 1M-token window causes **context rot** (attention degradation), latency spikes, and high cost. Manage context via four operations:
@@ -39,9 +39,9 @@ Avoid the **Naive Monolithic Agent** (one prompt with search + write + DB access
 
 ---
 
-## 5. Agent Skills (`SKILL.md`)
-Skills use **progressive disclosure**: only `name` + `description` load at startup; the full body and assets load only when triggered.
+## 5. Agent Skills (`SKILL.md` / `agentskills.io`)
+Skills (standardized alongside `AGENTS.md` under the Linux Foundation's Agentic AI Foundation) use **progressive disclosure**: only `name` + `description` load at startup; the full body and assets load only when triggered (or dynamically via MCP).
 - **Folder layout:** `SKILL.md` (required) + optional `scripts/` (deterministic scripts), `references/` (on-demand docs/schemas), `assets/` (templates), or flat sibling `.md` files for standalone KB repos.
-- **Frontmatter precision:** Make `description` specific because the orchestrator routes solely on it.
+- **Frontmatter precision:** Keep `name` ≤64 chars (lowercase, digits, hyphens) and `description` ≤1024 chars, specific enough that the orchestrator can route solely on it.
 - **Procedural, not conversational:** Write deterministic checklists/decision trees.
 - **Offload mechanical work to `scripts/`:** Run bundled Python/shell scripts for linting, validation, or formatting instead of having the LLM reinvent them.

@@ -39,7 +39,7 @@ Run this workflow periodically (e.g., weekly/monthly via your harness scheduler 
 - **Maintainer Mode:** Update `Last verified: YYYY-MM-DD` in modified KB files and `README.md` (leave `SKILL.md` and `preferences*.md` without it), and prune resolved Watchlist items below.
 - Summarize what changed, what was skipped, and any upcoming deprecations/risks.
 
-## Watchlist (Next Run: Dec 2, 2026+)
+## Watchlist (Next Run: Dec 16, 2026+)
 Remove verified/resolved items after updating the KB (Maintainer Mode), and add newly announced deprecations or price changes:
-- Verify **Antigravity** post-Nov 30, 2026 selector removals (`Gemini 4 Argon`, `Claude 4.6`, `GPT-OSS-120B`).
-- Verify **Gemini 4 Carbon** post-Dec 1, 2026 API pricing ($2/$10 → $4/$20 per 1M tokens).
+- Verify **Google AI Studio** post-Dec 15, 2026 removal of `Gemini 4 Argon` (`gemini-4-argon` auto-routing to `gemini-4-carbon`).
+- Check **GLM-5.4** open-weight release status (currently cloud-API/subscription-only).
